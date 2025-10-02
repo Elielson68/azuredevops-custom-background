@@ -5,6 +5,7 @@
   <meta charset="UTF-8">
   <title>Fundo Personalizável</title>
   <link rel="stylesheet" href="/popup/styles.css">
+  <script src="/popup/iro.min.js"></script>
 </head>
 
 <body>
@@ -16,7 +17,8 @@
     </div>
     <div class="form-group">
       <label for="bgColor">Cor do Fundo:</label>
-      <input type="color" id="bgColor" value="#000000">
+      <div id="colorPicker"></div>
+      <input type="hidden" id="bgColor" value="#FFFFFF">
     </div>
     <div class="form-group">
       <label for="bgAlpha">Transparência do Fundo (0 a 1):</label>
