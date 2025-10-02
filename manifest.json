@@ -1,0 +1,43 @@
+{
+  "manifest_version": 3,
+  "name": "Fundo do Lauro",
+  "version": "1.0",
+  "description": "Mostra o fundo do Lauro no Azure DevOps",
+  "action": {
+    "default_popup": "/popup/base.html",
+    "default_icon": {
+      "48": "/icons/icon48.png",
+      "128": "/icons/icon128.png",
+      "1024": "/icons/icon1024.png"
+    }
+  },
+  "permissions": [
+    "storage",
+    "activeTab",
+    "scripting",
+    "webNavigation",
+    "tabs"
+  ],
+  "host_permissions": [
+    "https://dev.azure.com/*",
+    "http://dev.azure.com/*"
+  ],
+  "icons": {
+    "48": "/icons/icon48.png",
+    "128": "/icons/icon128.png",
+    "1024": "/icons/icon1024.png"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://dev.azure.com/*",
+        "http://dev.azure.com/*"
+      ],
+      "js": [
+        "/content.js"
+      ],
+      "run_at": "document_idle",
+      "all_frames": true
+    }
+  ]
+}
