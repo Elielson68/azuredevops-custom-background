@@ -1,7 +1,4 @@
 document.addEventListener('DOMContentLoaded', function () {
-    const startBtn = document.getElementById('startBtn');
-    startBtn.addEventListener('click', startFullProcess);
-
     const saveConfigBtn = document.getElementById('saveConfigBtn');
     const bgImageUrlInput = document.getElementById('bgImageUrl');
     const bgColorInput = document.getElementById('bgColor');
@@ -23,12 +20,3 @@ document.addEventListener('DOMContentLoaded', function () {
         });
     });
 });
-
-// Inicia o processo completo de emissão
-async function startFullProcess() {
-    try {
-        chrome.storage.local.set({ isProcessing: true });
-    } catch (error) {
-        console.error('Erro no processo completo:', error);
-    }
-}
